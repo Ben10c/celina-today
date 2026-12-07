@@ -99,20 +99,20 @@ var SCHED_PRE={
    items:[["Reading — banded book, aloud (show diary)",20,"school"],["ESB — full run-through by heart (4P's and body)",20,"school"],["Spelling app",5,""],["Synthesis",20,""],["TT Rockstars — Garage",5,""]]}
 };
 var SCHED={
-1:{ctx:"Gymnastics 15:00–17:00 · collected by car, home ~17:30 · Week 14 · Week B",read:"after snack, ~17:45",
+1:{ctx:"Gymnastics 15:00–17:00 · collected by car, home ~17:30 · Week 15 · no home learning pack",read:"after snack, ~17:45",
    items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling app",5,""],["TT Rockstars — Garage",5,""],["NumBots",5,""]]},
-2:{ctx:"Rock climbing 15:00–16:00 · CCA bus F ~16:17, home ~16:45 · Week 14 Week B · library folder",read:"after snack, ~17:00",
-   items:[["Reading — banded book, aloud (show diary)",20,"school"],["Pre-learning — December celebrations poster",20,"school"],["Spelling app",5,""],["TT Rockstars — Garage",5,""],["Synthesis",15,""]]},
-3:{ctx:"Gymnastics 15:00–17:00 · collected by car, home ~17:30 · Week 14",read:"after snack, ~17:45",
+2:{ctx:"Rock climbing 15:00–16:00 · CCA bus F ~16:17, home ~16:45 · Week 15 · no home learning pack",read:"after snack, ~17:00",
+   items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling app",5,""],["TT Rockstars — Garage",5,""],["Synthesis",15,""]]},
+3:{ctx:"Gymnastics 15:00–17:00 · collected by car, home ~17:30 · Week 15 · no home learning pack",read:"after snack, ~17:45",
    items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling app",5,""],["TT Rockstars — Garage",5,""],["NumBots",5,""]]},
-4:{ctx:"No CCA · bus 062 ~15:12 Great Eastern Mansions, home ~15:45 · Week 14 Week B",read:"after snack, ~16:00",
-   items:[["Reading — banded book, aloud (show diary)",20,"school"],["Maths — times tables drills (timed sheets)",20,"school"],["Spelling app",5,""],["TT Rockstars — Garage",5,""],["Synthesis",15,""]]},
-5:{ctx:"No CCA · bus 062 ~15:12 · Week 14 Week B",read:"after snack, ~16:00",
-   items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling — suffix -ly recap (Show it + Find and Fix)",20,"school"],["Spelling app",5,""],["TT Rockstars — Garage",5,""],["Synthesis",15,""]]},
-6:{ctx:"Weekend · Week 14",read:"late morning",
-   items:[["Reading — banded book, aloud (show diary)",20,"school"],["Chinese — printed sheet (20 min, due Mon 7 Dec)",20,"school"],["Spelling app",5,""],["Synthesis",20,""],["TT Rockstars — Garage",5,""]]},
-0:{ctx:"Weekend · Week 14 · due Mon 7 Dec · finish poster · pack Chinese sheet",read:"late morning",
-   items:[["Reading — banded book, aloud (show diary)",20,"school"],["Finish December celebrations poster",20,"school"],["Spelling app",5,""],["Synthesis",20,""],["TT Rockstars — Garage",5,""]]}
+4:{ctx:"No CCA · bus 062 ~15:12 Great Eastern Mansions, home ~15:45 · Week 15 · no home learning pack",read:"after snack, ~16:00",
+   items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling app",5,""],["TT Rockstars — Garage",5,""],["Synthesis",15,""]]},
+5:{ctx:"Last day of term · finish 12:30, no CCAs · bus (3pm option) leaves 12:30 · Week 15 · no home learning pack",read:"after snack, once she's home",
+   items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling app",5,""],["TT Rockstars — Garage",5,""],["Synthesis",15,""]]},
+6:{ctx:"Weekend · term has ended · no home learning pack",read:"late morning",
+   items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling app",5,""],["Synthesis",20,""],["TT Rockstars — Garage",5,""]]},
+0:{ctx:"Weekend · term has ended · no home learning pack",read:"late morning",
+   items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling app",5,""],["Synthesis",20,""],["TT Rockstars — Garage",5,""]]}
 };
 
 // ---- Holiday / date overrides (maintained by Tanglin Trust) ----
@@ -174,7 +174,13 @@ var OVERRIDE={
  "2026-12-04":{ctx:"No CCA · bus 062 ~15:12 · Week 14 Week B",read:"after snack, ~16:00",normal:true,items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling — suffix -ly recap (Show it + Find and Fix)",20,"school"],["Spelling app",5,""],["TT Rockstars — Garage",5,""],["Synthesis",15,""]],extra:"Tonight: spelling recap of the suffix -ly or -ally (unit 4). 'Show it': syllable-slice the Orange jumping words (accident, occasion, ordinary, probably, naughty, busy), box the trickiest part, and rewrite each word twice. 'Find and Fix': find 10 misspelt -ly words in The Rainforest Expedition and write the root, then the correct -ly spelling. The daily spelling app is still the usual 5-minute item, separate from this school task."},
  "2026-12-05":{ctx:"Weekend · Week 14",read:"late morning",normal:true,items:[["Reading — banded book, aloud (show diary)",20,"school"],["Chinese — printed sheet (20 min, due Mon 7 Dec)",20,"school"],["Spelling app",5,""],["Synthesis",20,""],["TT Rockstars — Garage",5,""]],extra:"This morning: the printed Chinese Home Learning sheet (20 min this week, due Mon 7 Dec). It comes from her Chinese teacher; this Classroom PDF does not include the worksheet itself. Answers are shared after she hands it in on Monday. Reading and the usual apps as well."},
  "2026-12-06":{ctx:"Weekend · Week 14 · due tomorrow · finish poster · pack Chinese sheet",read:"late morning",normal:true,items:[["Reading — banded book, aloud (show diary)",20,"school"],["Finish December celebrations poster",20,"school"],["Spelling app",5,""],["Synthesis",20,""],["TT Rockstars — Garage",5,""]],extra:"Finish the December celebrations poster started on Tuesday (~20 min): research (Britannica and National Geographic Kids links on the sheet) and complete a poster like the WAGOLL, with a picture and a short explanation for each celebration. You can write about a celebration your family takes part in. Also pack the completed Chinese printed sheet (due Mon 7 Dec); if it is not done, finish it today (20 min). The sheet does not say whether Book B is needed. Show the reading diary tomorrow."},
- "2026-12-07":{ctx:"Week 14 hand-in · Chinese sheet due · gymnastics 15:00–17:00 · collected by car, home ~17:30",read:"after snack, ~17:45",normal:true,items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling app",5,""],["TT Rockstars — Garage",5,""],["NumBots",5,""]],extra:"Week 14 is due today (Chinese printed sheet in). The sheet did not say whether a book was needed. Show the reading diary. New Week 15 sheet TBC."}
+ "2026-12-07":{ctx:"Gymnastics 15:00–17:00 · collected by car, home ~17:30 · Week 15 · no home learning pack",read:"after snack, ~17:45",normal:true,items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling app",5,""],["TT Rockstars — Garage",5,""],["NumBots",5,""]],extra:"No home learning pack this week (last week of term). Standing items only. Week 14 was due today. Friday 11 Dec is the last day: Juniors finish at 12:30, no CCAs."},
+ "2026-12-08":{ctx:"Rock climbing 15:00–16:00 · CCA bus F ~16:17, home ~16:45 · Week 15 · no home learning pack",read:"after snack, ~17:00",normal:true,items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling app",5,""],["TT Rockstars — Garage",5,""],["Synthesis",15,""]],extra:"No home learning pack this week. Standing items and reading only. Friday is the last day of term (finish 12:30, no CCAs)."},
+ "2026-12-09":{ctx:"Gymnastics 15:00–17:00 · collected by car, home ~17:30 · Week 15 · no home learning pack",read:"after snack, ~17:45",normal:true,items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling app",5,""],["TT Rockstars — Garage",5,""],["NumBots",5,""]],extra:"Gymnastics night — standing items and reading only. No home learning pack this week. Friday is the last day of term (finish 12:30, no CCAs)."},
+ "2026-12-10":{ctx:"No CCA · bus 062 ~15:12 Great Eastern Mansions, home ~15:45 · Week 15 · no home learning pack",read:"after snack, ~16:00",normal:true,items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling app",5,""],["TT Rockstars — Garage",5,""],["Synthesis",15,""]],extra:"No home learning pack this week. Standing items and reading only. Tomorrow is the last day of term: Juniors finish at 12:30, no CCAs. Choose the 3pm bus option so the bus leaves at 12:30; any pickup change must be in by 09:30 tomorrow."},
+ "2026-12-11":{ctx:"Last day of term · finish 12:30, no CCAs · bus (3pm option) leaves 12:30 · Week 15 · no home learning pack",read:"after snack, once she's home",normal:true,items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling app",5,""],["TT Rockstars — Garage",5,""],["Synthesis",15,""]],extra:"Last day of Junior term. Finish at 12:30, no CCAs. The 3pm bus option leaves at 12:30; any pickup change must be in by 09:30. No home learning pack — standing items and reading only, keep tonight light. Term 2 starts Mon 4 Jan 2027."},
+ "2026-12-12":{ctx:"Weekend · term has ended · no home learning pack",read:"late morning",normal:true,items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling app",5,""],["Synthesis",20,""],["TT Rockstars — Garage",5,""]],extra:"Term 1 has ended. No home learning pack. Reading and the usual apps only. Term 2 starts Mon 4 Jan 2027."},
+ "2026-12-13":{ctx:"Weekend · term has ended · no home learning pack",read:"late morning",normal:true,items:[["Reading — banded book, aloud (show diary)",20,"school"],["Spelling app",5,""],["Synthesis",20,""],["TT Rockstars — Garage",5,""]],extra:"Term 1 has ended. No home learning pack. Reading and the usual apps only. Gymnastics Christmas Camp is Mon 14–Fri 18 Dec, 9am–12pm at school. Term 2 starts Mon 4 Jan 2027."}
 };
 function dayPlan(dt){var p=dayPlan0(dt);if(dkey(dt)<ESB_UNTIL){var n=Math.round(Date.UTC(dt.getFullYear(),dt.getMonth(),dt.getDate())/864e5);p.items=p.items.concat([[n%2?'ESB \u2014 Reading':'ESB \u2014 Poem',5,'']]);}return p;}
 function dayPlan0(dt){
@@ -183,7 +189,7 @@ function dayPlan0(dt){
   if(o.normal) return {ctx:o.ctx,read:o.read||s.read,items:o.items||s.items,extra:o.extra,hol:false};
   return {ctx:o.ctx,read:o.read||s.read,items:hItems(d,dt),extra:o.extra,hol:true};
 }
-var WEEK="Term 1 Week 14 · Week B";
+var WEEK="Term 1 Week 15 · no home learning pack";
 function dayTotal(d){var n=5;SCHED[d].items.forEach(function(i){n+=i[1]});return n}
 
 (function(){
