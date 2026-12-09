@@ -52,6 +52,8 @@ label.it input{appearance:none;-webkit-appearance:none;width:24px;height:24px;fl
 label.it input:checked{background:var(--today);border-color:var(--today)}
 label.it input:checked::after{content:"";position:absolute;left:7px;top:3px;width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(42deg)}
 .nm{flex:1;font-size:16px;line-height:1.35}
+.nm .sc{display:block;margin-top:6px;font-size:13px;font-weight:400;color:var(--ink-2);line-height:1.4}
+.nm .sc span{display:block;margin-top:2px}
 .m{font-family:"IBM Plex Mono",monospace;font-size:13.5px;color:var(--meta);font-variant-numeric:tabular-nums;white-space:nowrap}
 label.it.done .nm{color:var(--meta);text-decoration:line-through;text-decoration-thickness:1px}
 label.it.school{border-color:var(--school-line);background:var(--school-soft)}
@@ -182,7 +184,9 @@ var OVERRIDE={
  "2026-12-12":{ctx:"Weekend · term has ended · no home learning pack",read:"late morning",normal:true,items:[["Reading — banded book, aloud (show diary)",20,"school"],["Self-reading",5,""],["Spelling app",5,""],["Synthesis",20,""],["TT Rockstars — Garage",5,""]],extra:"Term 1 has ended. No home learning pack. Reading and the usual apps only. Term 2 starts Mon 4 Jan 2027."},
  "2026-12-13":{ctx:"Weekend · term has ended · no home learning pack",read:"late morning",normal:true,items:[["Reading — banded book, aloud (show diary)",20,"school"],["Self-reading",5,""],["Spelling app",5,""],["Synthesis",20,""],["TT Rockstars — Garage",5,""]],extra:"Term 1 has ended. No home learning pack. Reading and the usual apps only. Gymnastics Christmas Camp is Mon 14–Fri 18 Dec, 9am–12pm at school. Term 2 starts Mon 4 Jan 2027."}
 };
-function dayPlan(dt){var p=dayPlan0(dt);if(dkey(dt)<ESB_UNTIL){var n=Math.round(Date.UTC(dt.getFullYear(),dt.getMonth(),dt.getDate())/864e5);p.items=p.items.concat([[n%2?'ESB \u2014 Reading':'ESB \u2014 Poem',5,'']]);}return p;}
+var GYM_SC_FROM='2026-12-10';
+var GYM_SC='Gymnastics strength &amp; conditioning (10–15 min)<span class="sc"><span>2–3 rounds</span><span>☐ 1. Straight-arm plank + hollow body hold — lie on your back, lower back flat on the floor, arms by your ears, legs straight and a little off the ground. Hold 15–20 sec. (Straight shape for handstands, no arched back.)</span><span>☐ 2. Straight jumps on a line — tape line on the floor or a mat. Swing your arms up by your ears as you jump. Land softly in the same spot. (Beam jump timing.)</span><span>☐ 3. Tuck rocks — hug your knees to your chest, chin tucked, rock back and forth on a mat. Plus hanging knee raises on the pull-up bar. (Backward rolls.)</span><span>☐ 4. Calf raises — rise up onto your toes, then lower slowly.</span></span>';
+function dayPlan(dt){var p=dayPlan0(dt);var gk=dkey(dt),gd=dt.getDay();if(gk>=GYM_SC_FROM&&gd!==1&&gd!==3){p={ctx:p.ctx,read:p.read,items:p.items.concat([[GYM_SC,15,'gym']]),extra:p.extra,hol:p.hol};}if(dkey(dt)<ESB_UNTIL){var n=Math.round(Date.UTC(dt.getFullYear(),dt.getMonth(),dt.getDate())/864e5);p.items=p.items.concat([[n%2?'ESB \u2014 Reading':'ESB \u2014 Poem',5,'']]);}return p;}
 function dayPlan0(dt){
   var d=dt.getDay(), o=OVERRIDE[dkey(dt)], s=schedFor(dt);
   if(!o) return {ctx:s.ctx,read:s.read,items:s.items,hol:false};
@@ -215,7 +219,7 @@ function dayTotal(d){var n=5;SCHED[d].items.forEach(function(i){n+=i[1]});return
   var rows=[];
   function add(where,name,mins,isSchool,id){
     var l=document.createElement('label'); l.className='it'+(isSchool?' school':'');
-    l.innerHTML='<input type="checkbox" aria-label="'+name+'"><span class="nm">'+name+'</span>'+
+    l.innerHTML='<input type="checkbox" aria-label="'+name.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim()+'"><span class="nm">'+name+'</span>'+
       (isSchool?'<span class="tag">School</span>':'')+'<span class="m">'+mins+'\u200amin</span>';
     var cb=l.querySelector('input');
     cb.checked=!!state[id];
